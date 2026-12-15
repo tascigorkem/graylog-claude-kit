@@ -7,6 +7,12 @@ command-line interface between minor versions.
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-15
+
+### Added
+
+- A plugin icon (`.claude-plugin/icon.png`), used for the plugin's listing.
+
 ## [0.2.1] - 2026-12-15
 
 ### Added
@@ -60,7 +66,8 @@ First public release.
   return a short report.
 - Packaging as the `graylog-search` plugin in the `graylog-claude-kit` marketplace.
 
-[Unreleased]: https://github.com/tascigorkem/graylog-claude-kit/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/tascigorkem/graylog-claude-kit/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/tascigorkem/graylog-claude-kit/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/tascigorkem/graylog-claude-kit/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/tascigorkem/graylog-claude-kit/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/tascigorkem/graylog-claude-kit/releases/tag/v0.1.0
